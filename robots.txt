@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://middle.agentworld.top/sitemap.xml
